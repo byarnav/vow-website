@@ -33,7 +33,7 @@ Vow is not a website blocklist. It takes the whole Mac offline, so every browser
 
 ## Download
 
-- [Vow.dmg](https://raw.githubusercontent.com/byarnav/offline-lock-releases/main/Vow.dmg): free download, 3 full sessions free before purchase
+- [Vow.dmg](https://github.com/byarnav/offline-lock-releases/releases/latest/download/Vow.dmg): free download, 3 full sessions free before purchase
 
 ## Contact
 
